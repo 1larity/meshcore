@@ -1,0 +1,29 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local virtual environments
+venv/
+
+# IDE / editor metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and runtime artifacts
+*.log
+*.sqlite*
+*.db
+
+# Distribution / build artifacts
+dist/
+build/
+_build/
+
+# Secrets / config overrides
+.env
+
+# Legacy or unrelated copies in this repo
+meshcore_lan_gui_updated/
